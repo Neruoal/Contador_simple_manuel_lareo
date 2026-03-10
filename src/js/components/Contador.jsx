@@ -1,12 +1,11 @@
 import React from "react";
-import ReactDOM from 'react-dom/client'
 
 
 function Contador({num4, num3, num2, num1}){
 	return ( 
 
 		<div className="Count">
-			<div className="icon"></div>
+			<div className="icon"><i class="far fa-clock">O</i></div>
 			<div className="four">{num4 % 10}</div>
 			<div className="three">{num3 % 10}</div>
 			<div className="two">{num2 % 10}</div>

@@ -5,19 +5,22 @@ import ReactDOM from 'react-dom/client'
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap"
 
+
 // index.css'
 import '../styles/index.css'
 
+
 // components
 import Contador from './components/Contador';
+
 
 let counter = 0;
 
 setInterval(function(){
 
-const four = Math.floor(counter/600);
-const three = Math.floor(counter/60);
-const two = Math.floor(counter/10)%6;
+const four = Math.floor(counter/1000);
+const three = Math.floor(counter/100);
+const two = Math.floor(counter/10);
 const one = Math.floor(counter/1);
 
 counter ++
