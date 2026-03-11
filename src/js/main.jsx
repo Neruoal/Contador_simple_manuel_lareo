@@ -10,6 +10,7 @@ import "bootstrap"
 import '../styles/index.css'
 
 
+
 // components
 import Contador from './components/Contador';
 
